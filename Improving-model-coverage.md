@@ -38,5 +38,5 @@ Image classification is pretty well covered, but novel architectures could still
 ## Reinforcement learning
 * MiniGo (training)
 
-_Object detection (currently being developed in-house)_
-We're actively working on support for object detection models, 
+_Object detection: (currently being worked on by teams at Google)_
+We're actively working on support for object detection models, so please hold off to avoid duplicate work. Thanks!
